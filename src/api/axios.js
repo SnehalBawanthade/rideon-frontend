@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://rideon-backend-cbcf.onrender.com",
+  baseURL: process.env.REACT_APP_API_URL, // Use environment variable
 });
 
 API.interceptors.request.use((req) => {
