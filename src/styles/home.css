@@ -1,0 +1,30 @@
+.hero {
+  min-height: 90vh;
+  background: linear-gradient(to right, #50628c, #0b2c62);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #cbd5f5;
+}
+
+
+.hero-img {
+  width: 100%;          /* full width */
+  max-height: 410px;    /* adjust vertical height */
+  object-fit: cover;    /* crop nicely without stretching */
+  display: block;       /* removes small bottom gap */
+}
+
+

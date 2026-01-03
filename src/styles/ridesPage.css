@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.rides-page {
+  background: #cce0ff; /* soft gradient-like blue */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.rides-page h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #0b2c62, #50628c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 34px;
+}
+
+.ride-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ride-card {
+  background: linear-gradient(145deg, #ffffff, #f0f6ff);
+  border-radius: 15px;
+  padding: 22px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ride-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 24px rgba(0,0,0,0.2);
+}
+
+.ride-info p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #0b2c62;
+  font-weight: 500;
+}
+
+.city-emoji::before { content: "🚗 "; }
+.date-emoji::before { content: "📅 "; }
+.time-emoji::before { content: "⏰ "; }
+.seats-emoji::before { content: "🪑 "; }
+.price-emoji::before { content: "💰 "; }
+
+/* Colored tags for seats & price */
+.seats-emoji {
+  background: #d1f4dd;
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.price-emoji {
+  background: #ffe6d1;
+  padding: 3px 8px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.ride-card button {
+  margin-top: 15px;
+  padding: 12px 22px;
+  background: linear-gradient(90deg, #0b2c62, #50628c);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.ride-card button:hover {
+  background: linear-gradient(90deg, #274e8c, #3a68a1);
+  transform: translateY(-2px);
+}
+
+.ride-card button::before {
+  content: "🚘 ";
+  margin-right: 8px;
+}

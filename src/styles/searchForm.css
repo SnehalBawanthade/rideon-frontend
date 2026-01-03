@@ -1,0 +1,26 @@
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin: 20px auto;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.search-box input,
+.search-box select,
+.search-box button {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.search-box button {
+  background-color: #0b2c62;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background-color: #50628c;
+}

@@ -1,0 +1,88 @@
+.rides-page {
+  min-height: 100vh;
+  background-color: #f4f6fb;
+  padding: 40px 60px;
+}
+
+.rides-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #1f2a44;
+}
+
+/* Grid layout */
+.rides-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+/* Ride Card */
+.ride-card {
+  background: white;
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ride-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Route */
+.ride-route {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c3e70;
+  margin-bottom: 12px;
+}
+
+/* Details */
+.ride-info {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+/* Price */
+.ride-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0b5ed7;
+  margin: 12px 0;
+}
+
+/* Buttons */
+.ride-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #50628c;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.ride-btn:hover {
+  background: #3e4f7a;
+}
+
+/* Empty state */
+.no-rides {
+  text-align: center;
+  font-size: 18px;
+  color: #777;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .rides-page {
+    padding: 25px;
+  }
+}
